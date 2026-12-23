@@ -1,27 +1,30 @@
-# 💫 About Me:
-👨‍💻 Desenvolvedor Web apaixonado por tecnologia e inovação.<br>🚀 Busco criar soluções eficientes e escaláveis para desafios do mundo real.<br>💡 Sempre aberto a aprender novas tecnologias e colaborar em projetos impactantes.
+# Miguel Nanga Manuel
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-nanga-manuel-5576082a0/) [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/MiguelDeep)  
+**Redes · Administração de Sistemas · Cibersegurança**
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-nanga-manuel-5576082a0/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MiguelDeep)
 
+Sou técnico de informática e estudante de **Engenharia de Redes e Segurança Informática no ISTEC**, em Lisboa. Estou a aprofundar os meus conhecimentos em redes e administração de servidores para seguir carreira em cibersegurança defensiva.
 
+## BBytes Enterprise IT Lab
 
-# 🛢️ Databases:
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+No meu laboratório virtual, configuro serviços de rede, testo a comunicação entre máquinas e documento os problemas que encontro e como os resolvo.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MiguelDeep&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MiguelDeep&theme=dark&hide_border=false)<br/>
+Configurei um servidor Linux com **Apache e PHP-FPM** e usei Virtual Hosts para disponibilizar o site interno `bbytes.test` no mesmo endereço IP da página padrão do Apache.
 
+## O que estou a estudar
 
-### ✍️ Random Dev Quote
-"Código limpo é aquele que é fácil de entender e modificar." - Robert C. Martin
+- **Redes** — Endereçamento IP, subnetting e encaminhamento na preparação para o CCNA.
+- **Sistemas** — Administração de Linux e Windows Server, serviços de rede e Active Directory.
+- **Segurança defensiva** — Análise de tráfego com Wireshark, monitorização de eventos e fundamentos de SIEM.
 
+## Tecnologias e ferramentas
 
----
-[![](https://visitcount.itsvg.in/api?id=MiguelDeep&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Linux](https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=FCC624)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-A31F34?style=flat-square&logo=apache&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
